@@ -423,9 +423,9 @@ width: 430px;
     background-color:#949494;
     color: white;
 }
-.nav-tag li a{
+.card-body li a{
     text-decoration: none;
 }
-.nav-tag li{
+.card-body li{
     list-style: none;
 }
